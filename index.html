@@ -1,0 +1,937 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perfect Associates | Engineering · Construction · Consultancy</title>
+    <meta
+      name="description"
+      content="Perfect Associates — Your trusted partner for engineering equipment supply, construction, and industrial plant consultancy in Bangladesh."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ==============================
+       NAVIGATION
+       ============================== -->
+    <nav
+      id="navbar"
+      class="navbar"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <div class="nav-container">
+        <a href="#home" class="nav-logo" aria-label="Perfect Associates — Home">
+          <img
+            src="assets/logo.png"
+            alt="Perfect Associates"
+            id="logo-img"
+            onerror="
+              this.style.display = 'none';
+              document.getElementById('logo-text').style.display = 'flex';
+            "
+          />
+          <span id="logo-text" class="logo-text" style="display: none">
+            <span class="logo-perfect">Perfect</span>
+            <span class="logo-associates">Associates</span>
+          </span>
+        </a>
+
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links" role="list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#clients" class="nav-link">Clients</a></li>
+          <li><a href="#certificate" class="nav-link">Certificate</a></li>
+          <li>
+            <a href="#contact" class="nav-link contact-btn">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ==============================
+       HERO
+       ============================== -->
+    <section id="home" class="hero" aria-label="Hero banner">
+      <div class="hero-slides" aria-hidden="true">
+        <div
+          class="hero-slide active"
+          style="background-image: url(&quot;contect/service/hero1.jpeg&quot;)"
+        ></div>
+        <div
+          class="hero-slide"
+          style="background-image: url(&quot;contect/service/hero2.jpeg&quot;)"
+        ></div>
+        <div
+          class="hero-slide"
+          style="background-image: url(&quot;contect/service/hero3.jpeg&quot;)"
+        ></div>
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="hero-badge">Welcome to</p>
+        <h1 class="hero-title">
+          Perfect <span class="accent">Associates</span>
+        </h1>
+        <p class="hero-subtitle">
+          Engineering &nbsp;·&nbsp; Construction &nbsp;·&nbsp; Consultancy
+        </p>
+        <p class="hero-desc">
+          Your trusted partner for industrial solutions, infrastructure
+          development, and technical consultancy in Bangladesh.
+        </p>
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-primary">Our Services</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+      </div>
+
+      <div class="hero-dots" role="tablist" aria-label="Slideshow navigation">
+        <button
+          class="dot active"
+          data-index="0"
+          role="tab"
+          aria-label="Slide 1"
+          aria-selected="true"
+        ></button>
+        <button
+          class="dot"
+          data-index="1"
+          role="tab"
+          aria-label="Slide 2"
+          aria-selected="false"
+        ></button>
+        <button
+          class="dot"
+          data-index="2"
+          role="tab"
+          aria-label="Slide 3"
+          aria-selected="false"
+        ></button>
+      </div>
+    </section>
+
+    <!-- ==============================
+       ABOUT
+       ============================== -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Who We Are</span>
+          <h2 class="section-title">About Perfect Associates</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Perfect Associates is a leading multi-sector company based in
+              Dhaka, Bangladesh, specializing in engineering equipment supply,
+              construction services, and industrial plant consultancy. With
+              years of industry experience, we have built a reputation for
+              delivering quality, reliability, and technical excellence across a
+              diverse portfolio of projects.
+            </p>
+            <p>
+              From supplying power equipment and elevators to constructing steel
+              structures and designing industrial plants, we serve a wide range
+              of clients — from multinational corporations and government
+              agencies to real estate developers and garment industries
+              nationwide.
+            </p>
+            <a href="#services" class="btn btn-primary">Explore Our Services</a>
+          </div>
+
+          <div class="about-pillars">
+            <div class="pillar">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="36"
+                  height="36"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+              </div>
+              <div>
+                <h3>Engineering</h3>
+                <p>
+                  Power equipment, elevators &amp; escalators, and heavy
+                  machinery supply, maintenance and modernization.
+                </p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="36"
+                  height="36"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                  <polyline points="9 22 9 12 15 12 15 22" />
+                </svg>
+              </div>
+              <div>
+                <h3>Construction</h3>
+                <p>
+                  Pre-engineered steel structures, RCC buildings, retrofitting,
+                  glazing systems and industrial flooring.
+                </p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="36"
+                  height="36"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <line x1="18" y1="20" x2="18" y2="10" />
+                  <line x1="12" y1="20" x2="12" y2="4" />
+                  <line x1="6" y1="20" x2="6" y2="14" />
+                  <line x1="2" y1="20" x2="22" y2="20" />
+                </svg>
+              </div>
+              <div>
+                <h3>Consultancy</h3>
+                <p>
+                  Industrial plant design, engineering surveys, feasibility
+                  studies and project appraisals for manufacturing plants.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+       SERVICES
+       ============================== -->
+    <section id="services" class="services section section-dark">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">What We Do</span>
+          <h2 class="section-title">Our Services</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="services-tabs">
+          <div class="tab-buttons" role="tablist">
+            <button
+              class="tab-btn active"
+              data-tab="engineering"
+              role="tab"
+              aria-selected="true"
+              aria-controls="tab-engineering"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+              Engineering
+            </button>
+            <button
+              class="tab-btn"
+              data-tab="construction"
+              role="tab"
+              aria-selected="false"
+              aria-controls="tab-construction"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              </svg>
+              Construction
+            </button>
+            <button
+              class="tab-btn"
+              data-tab="consultancy"
+              role="tab"
+              aria-selected="false"
+              aria-controls="tab-consultancy"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <line x1="18" y1="20" x2="18" y2="10" />
+                <line x1="12" y1="20" x2="12" y2="4" />
+                <line x1="6" y1="20" x2="6" y2="14" />
+                <line x1="2" y1="20" x2="22" y2="20" />
+              </svg>
+              Consultancy
+            </button>
+          </div>
+
+          <div class="tab-panels">
+            <!-- Engineering -->
+            <div class="tab-panel active" id="tab-engineering" role="tabpanel">
+              <div
+                class="tab-image"
+                style="
+                  background-image: url(&quot;contect/service/service1.jpeg&quot;);
+                "
+                role="img"
+                aria-label="Engineering services"
+              ></div>
+              <div class="tab-content">
+                <h3>Engineering Services</h3>
+                <div class="service-groups">
+                  <div class="service-group">
+                    <h4>Power Equipment</h4>
+                    <ul>
+                      <li>Generator</li>
+                      <li>
+                        Substation Equipment (Transformer, HT/LT Switchgear, PFI
+                        Plant)
+                      </li>
+                      <li>Solar Power Systems</li>
+                      <li>MDB / SDB / Interlock Panel</li>
+                      <li>Lightning Protection System (LPS)</li>
+                      <li>Power Ventilation &amp; Exhaust Fan</li>
+                    </ul>
+                  </div>
+                  <div class="service-group">
+                    <h4>Elevators &amp; Escalators</h4>
+                    <ul>
+                      <li>Passenger Lift</li>
+                      <li>Panoramic / Capsule Lift</li>
+                      <li>Freight / Cargo Lift</li>
+                      <li>Bed / Hospital Lift</li>
+                      <li>Escalator</li>
+                    </ul>
+                  </div>
+                  <div class="service-group">
+                    <h4>Heavy Equipment</h4>
+                    <ul>
+                      <li>Tower Crane &amp; Overhead Crane</li>
+                      <li>Roller &amp; Excavator</li>
+                      <li>Pay Loader &amp; Forklift</li>
+                      <li>Tractor &amp; Dump Truck</li>
+                    </ul>
+                  </div>
+                  <div class="service-group">
+                    <h4>Maintenance</h4>
+                    <ul>
+                      <li>Modernization &amp; Overhauling</li>
+                      <li>Annual Maintenance Contracts</li>
+                      <li>Troubleshooting</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Construction -->
+            <div class="tab-panel" id="tab-construction" role="tabpanel">
+              <div
+                class="tab-image"
+                style="
+                  background-image: url(&quot;contect/service/2.jpeg&quot;);
+                "
+                role="img"
+                aria-label="Construction services"
+              ></div>
+              <div class="tab-content">
+                <h3>Construction Services</h3>
+                <div class="service-groups">
+                  <div class="service-group">
+                    <h4>Pre-Engineered Steel Structure</h4>
+                    <ul>
+                      <li>Industrial &amp; Factory Buildings</li>
+                      <li>Warehouse &amp; Storage Facilities</li>
+                      <li>Commercial Steel Buildings</li>
+                    </ul>
+                  </div>
+                  <div class="service-group">
+                    <h4>RCC Building &amp; Civil Works</h4>
+                    <ul>
+                      <li>Residential &amp; Commercial Buildings</li>
+                      <li>Foundation &amp; Structural Works</li>
+                      <li>Civil Infrastructure</li>
+                    </ul>
+                  </div>
+                  <div class="service-group">
+                    <h4>Retrofitting</h4>
+                    <ul>
+                      <li>Structural Retrofitting</li>
+                      <li>Building Renovation &amp; Upgrade</li>
+                      <li>Seismic Strengthening</li>
+                    </ul>
+                  </div>
+                  <div class="service-group">
+                    <h4>Glazing &amp; Flooring</h4>
+                    <ul>
+                      <li>Glazing System &amp; Façade Fabrication</li>
+                      <li>Industrial Flooring Solutions</li>
+                      <li>Curtain Wall Systems</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Consultancy -->
+            <div class="tab-panel" id="tab-consultancy" role="tabpanel">
+              <div
+                class="tab-image"
+                style="
+                  background-image: url(&quot;contect/service/service3.jpeg&quot;);
+                "
+                role="img"
+                aria-label="Consultancy services"
+              ></div>
+              <div class="tab-content">
+                <h3>Consultancy Services</h3>
+                <p class="tab-intro">
+                  Specialized industrial plant consultancy for food and plastic
+                  products manufacturing.
+                </p>
+                <div class="service-groups">
+                  <div class="service-group">
+                    <h4>Plant Design &amp; Engineering</h4>
+                    <ul>
+                      <li>Industrial Plant Machinery Design</li>
+                      <li>Process Technology Selection</li>
+                      <li>Layout &amp; Plant Design</li>
+                    </ul>
+                  </div>
+                  <div class="service-group">
+                    <h4>Surveys &amp; Studies</h4>
+                    <ul>
+                      <li>Engineering Survey</li>
+                      <li>Feasibility Study</li>
+                      <li>Project Appraisal</li>
+                    </ul>
+                  </div>
+                  <div class="service-group">
+                    <h4>Installation &amp; Commissioning</h4>
+                    <ul>
+                      <li>Installation Services</li>
+                      <li>Testing &amp; Commissioning</li>
+                      <li>Food Products Manufacturing Plant</li>
+                      <li>Plastic Products Manufacturing Plant</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- .tab-panels -->
+        </div>
+        <!-- .services-tabs -->
+      </div>
+    </section>
+
+    <!-- ==============================
+       CLIENTS
+       ============================== -->
+    <section id="clients" class="clients section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Clients</span>
+          <h2 class="section-title">Trusted By</h2>
+          <div class="section-divider"></div>
+          <p class="section-desc">
+            We are proud to serve a diverse range of clients across Bangladesh —
+            from leading conglomerates and government institutions to
+            international organizations and industry leaders.
+          </p>
+        </div>
+
+        <div class="client-groups">
+          <div class="client-group">
+            <h4 class="client-group-title">
+              <span class="client-group-icon" aria-hidden="true">&#9670;</span>
+              Groups of Companies
+            </h4>
+            <div class="client-list">
+              <span>Aftab Group</span>
+              <span>GQ Group</span>
+              <span>Pakiza Group</span>
+              <span>Abdul Monem Group</span>
+              <span>Skyview Group</span>
+              <span>Habib Group</span>
+              <span>RF Group</span>
+              <span>BHB Group</span>
+              <span>Sagufta Group</span>
+              <span>X-Index Group</span>
+            </div>
+          </div>
+
+          <div class="client-group">
+            <h4 class="client-group-title">
+              <span class="client-group-icon" aria-hidden="true">&#9670;</span>
+              BD Army Projects
+            </h4>
+            <div class="client-list">
+              <span>HQ 19 ECB Chittagong</span>
+              <span>Mirpur Cantt Public School</span>
+              <span>Cantonment Board Market Kochukhet</span>
+              <span>Mymensing Cantonment</span>
+              <span>Rayerbag Boddhobhumi</span>
+            </div>
+          </div>
+
+          <div class="client-group">
+            <h4 class="client-group-title">
+              <span class="client-group-icon" aria-hidden="true">&#9670;</span>
+              Multinationals &amp; Corporate
+            </h4>
+            <div class="client-list">
+              <span>SMEC International</span>
+              <span>ACE Consultants</span>
+              <span>ILO</span>
+              <span>Action Aid</span>
+              <span>Orient Energy Systems</span>
+              <span>Golden Rise Chinese Restaurant</span>
+              <span>Mayor House Gulshan</span>
+            </div>
+          </div>
+
+          <div class="client-group">
+            <h4 class="client-group-title">
+              <span class="client-group-icon" aria-hidden="true">&#9670;</span>
+              Industries
+            </h4>
+            <div class="client-list">
+              <span>Blue Ocean Ltd.</span>
+              <span>Peninsula Dresses</span>
+              <span>Alif Accessories</span>
+              <span>Rival Knit Composite</span>
+              <span>Maryland Composite Knitwear</span>
+              <span>Shamaftex</span>
+              <span>Poyran Leather Complex</span>
+              <span>Aurallia Color Apparels</span>
+              <span>Classic Packaging</span>
+              <span>OEKO TEX</span>
+            </div>
+          </div>
+
+          <div class="client-group">
+            <h4 class="client-group-title">
+              <span class="client-group-icon" aria-hidden="true">&#9670;</span>
+              Real Estate
+            </h4>
+            <div class="client-list">
+              <span>Subasatu Properties</span>
+              <span>Prakalpa Kaushali</span>
+              <span>Mars Builders</span>
+              <span>Authentic Properties</span>
+              <span>R&amp;T Properties</span>
+              <span>Amilton Developments</span>
+              <span>Celestial Housing</span>
+              <span>Max Design &amp; Development</span>
+              <span>Meghna Real Estate</span>
+            </div>
+          </div>
+        </div>
+        <!-- .client-groups -->
+      </div>
+    </section>
+
+    <!-- ==============================
+       CERTIFICATE
+       ============================== -->
+    <section id="certificate" class="certificate section section-dark">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">Authorized Perfect Associates</h2>
+          <div class="section-divider"></div>
+          <p class="section-desc">
+            Perfect Associates is an officially authorized distributor,
+            certified by leading international manufacturers. We hold official
+            authorizations ensuring the highest standards of quality,
+            authenticity, and trust.
+          </p>
+        </div>
+
+        <div class="cert-wrapper">
+          <div class="cert-badge">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="32"
+              height="32"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+            <h3>Official Authorization</h3>
+            <p>Perfect Associates - Authorized Distributor in Bangladesh</p>
+          </div>
+
+          <img
+            src="contect/service/certificate.jpeg"
+            alt="SL Elevator — Official Authorization Certificate for Perfect Associates"
+            class="cert-image"
+          />
+          <p class="cert-caption">
+            <strong>Certificate of Authorization:</strong> SL Elevator Co. Ltd.
+            - Perfect Associates is the authorized distributor of "SL Elevator"
+            brand in Bangladesh, fully qualified and technically trained to
+            provide complete technical support.
+          </p>
+
+          <div class="cert-details">
+            <div class="cert-detail-item">
+              <strong>Distributor:</strong> PERFECT ASSOCIATES
+            </div>
+            <div class="cert-detail-item">
+              <strong>Address:</strong> Suite No#1303, Level #12, Shah Ali
+              Plaza, Mirpur-10, Dhaka-1216, Bangladesh
+            </div>
+            <div class="cert-detail-item">
+              <strong>Authorization:</strong> Official Distributor of SL
+              Elevator Brand
+            </div>
+            <div class="cert-detail-item">
+              <strong>Validity:</strong> June 17, 2020 to June 17, 2023
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+       CONTACT
+       ============================== -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Contact Us</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <h4>Our Office</h4>
+                <p>
+                  Suite No#1303, Level #12<br />Shah Ali Plaza, Mirpur-10<br />Dhaka-1216,
+                  Bangladesh
+                </p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.35 2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.77-.77a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h4>Phone</h4>
+                <p>
+                  Please reach out via the contact form or visit our office for
+                  inquiries.
+                </p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                  />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div>
+                <h4>Email</h4>
+                <p>
+                  Send us a message using the form and we will respond promptly.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name"
+                  >Full Name
+                  <span class="required" aria-hidden="true">*</span></label
+                >
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your full name"
+                  required
+                  autocomplete="name"
+                />
+                <span class="field-error" id="name-error" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="email"
+                  >Email Address
+                  <span class="required" aria-hidden="true">*</span></label
+                >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="your@email.com"
+                  required
+                  autocomplete="email"
+                />
+                <span class="field-error" id="email-error" role="alert"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="+880 ..."
+                  autocomplete="tel"
+                />
+              </div>
+              <div class="form-group">
+                <label for="subject"
+                  >Subject
+                  <span class="required" aria-hidden="true">*</span></label
+                >
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="How can we help?"
+                  required
+                />
+                <span
+                  class="field-error"
+                  id="subject-error"
+                  role="alert"
+                ></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message"
+                >Message
+                <span class="required" aria-hidden="true">*</span></label
+              >
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+              <span class="field-error" id="message-error" role="alert"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+            </button>
+            <div
+              class="form-success"
+              id="form-success"
+              style="display: none"
+              role="alert"
+              aria-live="polite"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                aria-hidden="true"
+              >
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Thank you! Your message has been received. We will get back to you
+              soon.
+            </div>
+          </form>
+        </div>
+        <!-- .contact-grid -->
+      </div>
+    </section>
+
+    <!-- ==============================
+       FOOTER
+       ============================== -->
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img
+              src="assets/logo.png"
+              alt="Perfect Associates"
+              class="footer-logo"
+              onerror="
+                this.style.display = 'none';
+                document.getElementById('footer-logo-text').style.display =
+                  'flex';
+              "
+            />
+            <span
+              id="footer-logo-text"
+              class="logo-text footer-logo-text"
+              style="display: none"
+            >
+              <span class="logo-perfect">Perfect</span>
+              <span class="logo-associates">Associates</span>
+            </span>
+            <p class="footer-tagline">
+              Engineering · Construction · Consultancy
+            </p>
+            <p>
+              Your trusted partner for industrial solutions and infrastructure
+              development across Bangladesh.
+            </p>
+          </div>
+
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#clients">Clients</a></li>
+              <li><a href="#certificate">Certificate</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-services">
+            <h4>Services</h4>
+            <ul>
+              <li>Power Equipment</li>
+              <li>Elevators &amp; Escalators</li>
+              <li>Heavy Equipment</li>
+              <li>Steel Structure</li>
+              <li>RCC Civil Construction</li>
+              <li>Industrial Consultancy</li>
+            </ul>
+          </div>
+
+          <div class="footer-address">
+            <h4>Contact</h4>
+            <address>
+              <p>
+                Suite No#1303, Level #12<br />Shah Ali Plaza, Mirpur-10<br />Dhaka-1216,
+                Bangladesh
+              </p>
+            </address>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; <span id="year">2026</span> Perfect Associates. All rights
+            reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
